@@ -1,0 +1,26 @@
+{
+  "name": "javascriptexercises",
+  "version": "1.0.0",
+  "description": "Esta guía te ayudará a desarrollar habilidades fundamentales y avanzadas en JavaScript mediante la práctica. Cada ejercicio incluye un enunciado claro, requerimientos específicos y una dificultad estimada.",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OscarLetelier/JavaScriptExercises.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/OscarLetelier/JavaScriptExercises/issues"
+  },
+  "homepage": "https://github.com/OscarLetelier/JavaScriptExercises#readme",
+  "devDependencies": {
+    "jest": "^30.0.5"
+  }
+}

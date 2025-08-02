@@ -1,0 +1,61 @@
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependency directories
+jspm_packages/
+
+# Build output
+dist/
+build/
+
+# Optional npm cache directory
+.npm/
+
+# Optional eslint cache
+.eslintcache
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# macOS Finder settings
+Icon?
+._*
+
+# VSCode settings
+.vscode/
+.history/
+
+# Test coverage
+coverage/
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Babel cache
+.babel.cache.json
+
+# Temp files
+*.tmp
+*.temp
+
+# Logs & Reports
+*.log
+*.csv
+*.tgz
+*.gz
+
+# Editor folders
+.idea/
+*.sublime-workspace
+*.sublime-project
